@@ -1,6 +1,6 @@
 cask "zerodeck-agent" do
-  version "1.0.13"
-  sha256 "b4a6968352e4a40a84e74b1b056feb72b02619d4dfa42ac5733780ed488bf0ce"
+  version "1.0.14"
+  sha256 "181101643409f3dec3e4b1c774e1a1663a3c6c2ad9bf6671781d84a472857847"
 
   url "https://github.com/leonardo204/zerodeck/releases/download/v#{version}/zerodeck-agent-#{version}.zip"
   name "zerodeck Agent"
